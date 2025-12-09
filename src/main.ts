@@ -161,7 +161,6 @@ const gameOverlay = document.getElementById('game-overlay')!;
 const gameStatus = document.getElementById('game-status')!;
 const gameBoardArea = document.getElementById('game-board-area')!;
 const quitGameBtn = document.getElementById('quit-game-btn')!;
-const joinGameBtn = document.getElementById('join-game-btn')!;
 const gameSelectModal = document.getElementById('game-select-modal')!;
 const closeGameSelect = document.getElementById('close-game-select')!;
 const startTTTBtn = document.getElementById('start-ttt')!;
@@ -705,7 +704,6 @@ quitGameBtn.addEventListener('click', () => {
 // Game Rendering
 function renderBoard(gameState: any) {
   gameBoardArea.innerHTML = ''; // Clear previous board
-  let statusText = '';
 
   if (gameState.type === 'tictactoe') {
     renderTTT(gameState);
